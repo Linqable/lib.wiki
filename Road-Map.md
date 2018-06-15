@@ -1,0 +1,102 @@
+### RoadMap
+#### Standard: 
+- [x] First
+- [x] FirstOrDefault
+- [x] Last
+- [x] LastOrDefault
+- [x] Select
+- [x] SelectMany
+- [x] Where
+- [x] Any
+- [x] All
+- [x] Sum
+- [x] Take
+- [ ] TakeWhile
+- [x] Min & Max
+- [x] MinBy & MaxBy
+- [x] IsDefault
+- [x] OrderBy
+- [ ] Range
+- [x] Reverse
+- [x] Single
+- [x] SingleOrDefault
+- [ ] SkipWhile 
+- [x] ThenBy
+- [x] ThenByDescending
+- [x] ToArray
+- [x] Union
+- [x] Zip
+- [x] Aggregate
+- [x] Count
+- [ ] Average
+- [ ] Append
+- [x] Contains
+- [x] DefaultIfEmpty
+- [x] Distinct
+- [x] Except
+- [ ] GroupBy
+- [ ] GroupJoin
+- [ ] Join
+#### Advanced:
+- [x] Acquire
+- [ ] AggregateRight
+- [ ] Assert
+- [ ] AssertCount
+- [x] AtLeast
+- [x] AtMost
+- [ ] ~~Backsert~~
+- [x] Batch
+- [ ] ~~Cartesian~~
+- [ ] Choose (Deferred typescript 3)
+- [ ] Concat
+- [x] Consume
+- [ ] CountBetween & CountBy & CountDown & CompareCount
+- [ ] EndsWith
+- [ ] EquiZip
+- [ ] DistinctBy
+- [ ] Exactly
+- [ ] ExceptBy
+- [x] Exclude
+- [ ] ~~FallbackIfEmpty~~
+- [ ] FillBackward & FillForward
+- [x] Flatten
+- [ ] ~~Fold~~
+- [ ] FullGroupJoin
+- [ ] FullJoin
+- [ ] Generate & GenerateByIndex
+- [ ] GroupAdjacent
+- [ ] Index
+- [ ] Insert
+- [ ] Interleave
+- [x] Lag
+- [ ] Lead
+- [ ] LeftJoin
+- [x] Move
+- [ ] OrderedMerge
+- [ ] Pad & PadStart
+- [x] Pairwise
+- [ ] PartialSort & PartialSortBy
+- [ ] Partition
+- [ ] Permutations
+- [x] Pipe
+- [ ] Prepend
+- [ ] ~~PreScan~~
+- [ ] Random & RandomDouble & RandomSubset
+- [ ] ~~Rank & RankBy~~
+- [ ] Repeat
+- [ ] RightJoin
+- [ ] RunLengthEncode
+- [ ] Scan & ScanRight
+- [ ] Segment
+- [ ] ~~Sequence~~
+- [ ] Shuffle
+- [ ] SkipLast & SkipUntil
+- [ ] Slice
+- [ ] SortedMerge
+- [ ] Split
+- [ ] StartsWith
+- [ ] Subsets
+- [ ] TagFirstLast
+- [ ] ~~Transpose~~
+- [ ] TakeEvery & TakeLast & TakeUntil
+- [ ] ~~ZipLongest & ZipShortest~~
