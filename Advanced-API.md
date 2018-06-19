@@ -1,5 +1,16 @@
 **Advanced API**
 
+#### Evaluate  
+Returns a sequence containing the values resulting from invoking (in order) each function in the source sequence of functions.
+
+```TypeScript
+let array = [() => "Chtholly", () => "Ithea", () => 1 + 1, () => !true]
+
+/* ... */
+
+array.Evaluate(); // => ["Chtholly", "Ithea", 2, false]
+```
+
 #### Acquire
 Ensures that a source sequence of objects are all acquired successfully. 
 If the acquisition of any one fails then those successfully acquired till that point are delete
